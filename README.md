@@ -1,11 +1,11 @@
 # 🛡 Ch3rs0vsky
 
-**`retr0 (CyberSec Engineering Student/Jr. Pentester/CTF Player)`**
+**`retr0 (CyberSec Engineering - Pentester/CTF Player)`**
 
 I am a Cybersecurity engineering student with a strong passion for Ethical Hacking and Offensive Security. I am an enthusiastic learner who actively seeks opportunities to enhance my skills in this field by actively participating in TryHackMe, HackTheBox, and various CTF platforms. I firmly believe that mastering cybersecurity is knowing that you will always remain a student in the world of cybersecurity.
 
 
-<iframe src="https://tryhackme.com/api/v2/badges/public-profile?userPublicId=6775828" style='border:none;'></iframe>
+<img src="https://tryhackme-badges.s3.amazonaws.com/ch3rs0vsky.png" alt="Your Image Badge" />
 ---
 
 
